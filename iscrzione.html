@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Iscrizione</title>
+</head>
+<body>
+     <link rel="stylesheet" href="iscrizione.css">
+    
+    <header>
+    <h1>Modulo di iscrizione</h1>
+    <nav>
+    <p><a href="index.html" class="btn">Home</a></p>
+    </nav>
+</header>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iscrizione Corso</title>
+</head>
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iscrizione Corso</title>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Iscriviti al Corso</h2>
+
+    <form id="contact-form">
+
+      <label>Nome</label>
+      <input type="text" name="nome" required>
+
+      <label>Cognome</label>
+      <input type="text" name="cognome" required>
+
+      <label>Data di nascita</label>
+      <input type="date" name="data_nascita" required>
+
+      <label>Indirizzo</label>
+      <input type="text" name="indirizzo" required>
+
+      <label>Nazionalità</label>
+      <input type="text" name="nazionalita" required>
+
+      <label>Telefono</label>
+      <input type="tel" name="telefono" required>
+
+      <label>Email</label>
+      <input type="email" name="email" required>
+
+      <label>Corsi che vuoi svolgere</label>
+      <input type="text" name="corso" required>
+
+      <br><br>
+
+      <button type="submit">Iscriviti</button>
+
+    </form>
+  </div>
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+  <script>
+    emailjs.init("qmBbYJZfLYynVsF38");
+  </script>
+
+  <script src="iscrizioni.js"></script>
+
+</body>
